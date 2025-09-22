@@ -15,7 +15,11 @@ namespace FirstProject
             first = Console.ReadLine();
             Console.WriteLine("Enter your last name: ");
             last = Console.ReadLine();
+<<<<<<< HEAD
             Console.WriteLine("Hello, {0} {1}", first, last);
+=======
+            
+>>>>>>> 25f8aac2860da4e32cbff5ab3a5624753dca1e7e
             Console.ReadLine();
         }
     }
